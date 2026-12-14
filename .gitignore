@@ -1,0 +1,7 @@
+# Private configuration
+config.h
+BG95_config.h
+
+# Build outputs
+Debug/
+Release/
