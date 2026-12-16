@@ -65,6 +65,10 @@ The firmware is designed for a custom PCB built around the STM32U545 microcontro
 | TIM2 | Periodic route recording |
 | GPDMA | UART and ADC data transfers |
 | RNG | Session token generation |
+<img width="3336" height="2016" alt="GPStracker_3 0_front" src="https://github.com/user-attachments/assets/8a1bce31-3c5e-4854-b2b0-624d3039bee0" />
+
+<img width="2069" height="2016" alt="GPStracker_3 0_back_cuted" src="https://github.com/user-attachments/assets/92b7797a-7738-4661-945a-0f14cc3fafd8" />
+
 
 ---
 
