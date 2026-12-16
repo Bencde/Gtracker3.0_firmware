@@ -427,6 +427,10 @@ The structure above highlights the main application files. Generated peripheral 
 | UART debugging and logging | ✅ Implemented |
 | Power consumption optimization | 🔄 In progress |
 | Long-term field testing | 🔄 In progress |
+| Adapt sampling and upload intervalls | 🔄 In progress |
+| Add geofencing with entry/exit events and notifications in the mobile application | 🔄 In progress |
+|  Resume interrupted GPX transfers from the last confirmed chunk | 🔄 In progress |
+
 
 ---
 
